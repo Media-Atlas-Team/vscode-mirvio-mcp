@@ -1,7 +1,7 @@
 {
   "name": "mirvio-mcp",
   "displayName": "Mirvio MCP Connector",
-  "description": "1-click hosted MCP v1.2.0 server installer for Mirvio Cloud Video & Audio Tools (8 MCP tools, 12-network /ad-specs.json & 59 browser tools incl. Meta Ad Preview & Social-to-Native Adapter) in VS Code and Cursor (Media Atlas).",
+  "description": "1-click hosted MCP v1.2.0 server installer for Mirvio Cloud Video & Audio Tools (8 MCP tools, 9 cloud ops, Chrome Downloader v1.7.0, 12-network /ad-specs.json & 59 browser tools) in VS Code and Cursor (Media Atlas).",
   "version": "1.0.0",
   "publisher": "media-atlas",
   "license": "MIT",
@@ -13,7 +13,7 @@
   "homepage": "https://mirvio.ai/mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/media-atlas/vscode-mirvio-mcp.git"
+    "url": "https://github.com/Media-Atlas-Team/vscode-mirvio-mcp.git"
   },
   "icon": "media/icon.png",
   "engines": {
